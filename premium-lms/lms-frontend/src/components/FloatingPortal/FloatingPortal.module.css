@@ -1,0 +1,37 @@
+.portal{
+position:fixed;
+left:30px;
+bottom:40px;
+width:190px;
+background:white;
+padding:18px;
+border-radius:20px;
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+z-index:999;
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+
+.portal h4{
+color:#64748B;
+margin-bottom:6px;
+}
+
+.portal button{
+padding:13px;
+border-radius:30px;
+color:white;
+font-weight:600;
+}
+
+.student{background:#006D77;}
+.teacher{background:#7C3AED;}
+.admin{background:#FF9838;}
+.parent{background:#22C55E;}
+
+@media(max-width:768px){
+.portal{
+display:none;
+}
+}

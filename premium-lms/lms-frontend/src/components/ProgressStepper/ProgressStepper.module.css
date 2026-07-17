@@ -1,0 +1,27 @@
+.stepper{
+
+display:flex;
+
+gap:12px;
+
+margin:25px 0 28px;
+
+}
+
+.line{
+
+height:4px;
+
+flex:1;
+
+border-radius:30px;
+
+background:#E5E7EB;
+
+}
+
+.active{
+
+background:#006D77;
+
+}

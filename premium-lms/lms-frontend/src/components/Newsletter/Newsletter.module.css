@@ -1,0 +1,44 @@
+.section{
+padding:100px 0;
+background:#F8FAFC;
+}
+
+.box{
+background:#006D77;
+padding:60px;
+border-radius:30px;
+text-align:center;
+color:white;
+}
+
+.box h2{
+font-size:46px;
+margin-bottom:20px;
+}
+
+.box p{
+margin-bottom:35px;
+opacity:.9;
+}
+
+.form{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.form input{
+width:420px;
+padding:18px;
+border:none;
+border-radius:40px;
+}
+
+.form button{
+padding:18px 34px;
+border-radius:40px;
+background:#FF9838;
+color:white;
+font-weight:700;
+}

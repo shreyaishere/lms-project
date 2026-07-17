@@ -1,0 +1,269 @@
+.wrapper {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  width: 100%;
+  height: 100vh;
+  overflow: auto;
+  background: #ffffff;
+}
+
+/* keep the overall layout height constrained but allow scroll */
+.wrapper {
+  min-height: 100vh;
+  max-height: 100vh;
+}
+
+/* Allow the auth page to scroll when content is taller than viewport */
+@media (max-width: 992px) {
+  .wrapper {
+    overflow-y: auto;
+  }
+
+  /* ensure right panel can scroll too when needed */
+  .right {
+    align-items: flex-start;
+    overflow-y: auto;
+  }
+}
+
+/*  LEFT PANEL  */
+
+.left {
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 70px;
+
+  background: linear-gradient(180deg, #065f69 0%, #0a707a 50%, #0b6c74 100%);
+}
+
+/* Large Circle */
+
+.left::before {
+  content: "";
+
+  position: absolute;
+
+  width: 620px;
+  height: 620px;
+
+  left: -330px;
+  top: -210px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.04);
+
+  filter: blur(2px);
+}
+
+/* Bottom Circle */
+
+.left::after {
+  content: "";
+
+  position: absolute;
+
+  width: 520px;
+  height: 520px;
+
+  right: -230px;
+  bottom: -220px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/*  Floating Shapes  */
+
+.left .shape1,
+.left .shape2,
+.left .shape3,
+.left .shape4,
+.left .shape5,
+.left .shape6 {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+/* Circle */
+
+.left .shape1 {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+
+  left: 70px;
+  top: 120px;
+}
+
+/* Circle */
+
+.left .shape2 {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+
+  left: 210px;
+  top: 145px;
+}
+
+/* Rounded Rectangle */
+
+.left .shape3 {
+  width: 130px;
+  height: 50px;
+
+  border-radius: 40px;
+
+  top: 145px;
+  right: 150px;
+}
+
+/* Circle */
+
+.left .shape4 {
+  width: 85px;
+  height: 85px;
+
+  border-radius: 50%;
+
+  right: 80px;
+  top: 120px;
+}
+
+/* Rounded Rectangle */
+
+.left .shape5 {
+  width: 150px;
+  height: 46px;
+
+  border-radius: 40px;
+
+  left: 80px;
+  bottom: 110px;
+}
+
+/* Rounded Rectangle */
+
+.left .shape6 {
+  width: 130px;
+  height: 46px;
+
+  border-radius: 40px;
+
+  right: 90px;
+  bottom: 200px;
+}
+
+/*  RIGHT  */
+
+.right {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: #ffffff;
+
+  padding: 60px;
+}
+
+/*  Responsive  */
+
+@media (max-width: 1200px) {
+  .wrapper {
+    grid-template-columns: 45% 55%;
+  }
+
+  .left {
+    padding: 50px;
+  }
+}
+
+@media (max-width: 992px) {
+  .wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .left {
+    display: none;
+  }
+
+  .right {
+    padding: 40px 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .right {
+    padding: 25px 18px;
+  }
+}
+/* .wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+  background: #fff;
+}
+
+.left {
+  background: #006d77;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  padding: 60px;
+}
+
+.right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  background: white;
+}
+
+.left::before {
+  content: "";
+  position: absolute;
+  width: 700px;
+  height: 700px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.03);
+  top: -250px;
+  left: -250px;
+}
+
+.left::after {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.03);
+  bottom: -200px;
+  right: -150px;
+}
+
+@media (max-width: 992px) {
+  .wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .left {
+    display: none;
+  }
+
+  .right {
+    padding: 40px 20px;
+  }
+} */
